@@ -1,3 +1,4 @@
+# The project is based on Microsoft SQL Server Management Studio
 # 🛒 E-Commerce Performance & Customer Retention Analytics (Advanced SQL)
 
 ## 🏢 Project Overview
@@ -7,7 +8,7 @@ This project serves as a comprehensive E-Commerce Analytics Suite. Using raw tra
 
 ## 🛠️ Advanced SQL Techniques Utilized
 * **Database Management:** Flat File raw data ingestion (`.csv` to T-SQL).
-* **Multiple CTEs (Common Table Expressions):** Chained temporary tables to break down complex logic into readable, modular code pipelines.
+* **Multiple CTEs (Common Table Expressions):** Chained temporary tables to break down complexS logic into readable, modular code pipelines.
 * **Window Functions (`NTILE`, `LAG`, `OVER`):** * Used `NTILE(4)` to dynamically calculate quartiles for Recency, Frequency, and Monetary scores.
   * Used `LAG()` and a sliding window (`OVER`) to pull historical revenue data into current rows for exact MoM percentage comparisons without collapsing the dataset.
 * **Advanced Logic (`CASE WHEN`):** Translated raw numerical scores into actionable English business labels (e.g., "At Risk", "Champions").
